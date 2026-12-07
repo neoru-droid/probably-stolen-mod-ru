@@ -1,11 +1,15 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/probably-stolen/)
 
 # Probably Stolen - Pawn Terminal Mod Menu v1.0 [EN / RU]
 
 In-game mod menu (`Mods/NeoruPawnTerminal`), dynamic Cheat Engine table (`.CT`, `+18`), and optional Rich Start save file for **Probably Stolen** (tested on patch `0.46D` / `VERSION 100-REV13`, Steam build `26525552`). Built as a native plugin for the game's own ModLoader with instant `RU / EN` language switching in the header. Support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
 
-Downloads in [GitHub Releases](https://github.com/neoru-droid/probably-stolen-mod-ru/releases/latest):
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/probably-stolen/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/probably-stolen-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/24e80506-871d-4223-887a-0b25a9d9389a)
+
+Included packages:
 - **`ProbablyStolen-PawnTerminal-Mod-v1.0.zip`**: native `Mods/` plugin (`NeoruPawnTerminal.dll`, `manifest.xml`, `install-steamdeck.sh`, `README_EN.txt`, `README_RU.txt`).
 - **`ProbablyStolen_RU_v1.0.CT`** / **`ProbablyStolen-CheatTable-RU-v1.0.zip`**: Cheat Engine 7.5+ dynamic Unity Mono table (`+18` bilingual RU / EN scripts with clean rollback).
 - **`ProbablyStolen-Save-RichStart-RU-v1.0.zip`**: optional early-day save (`500,000 Credits`, `1,500 Wild Favor`, starting debt cleared, zero Security evidence, Luck `100`).
@@ -77,7 +81,6 @@ Downloads in [GitHub Releases](https://github.com/neoru-droid/probably-stolen-mo
 
 - [GitHub Releases](https://github.com/neoru-droid/probably-stolen-mod-ru/releases/latest)
 - [Game page with live demo video and screenshots](https://neoru-droid.github.io/en/games/probably-stolen/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -90,6 +93,10 @@ Author: **neoru-droid**
 # Probably Stolen - Мод-меню «Терминал Скупщика» v1.0 [EN / RU]
 
 Сделал внутриигровое мод-меню для **Probably Stolen** (проверено на патче `0.46D` / `VERSION 100-REV13`, сборка Steam `26525552`), динамическую таблицу Cheat Engine (`.CT`, `+18`) и отдельное стартовое сохранение «Богатый старт». Мод работает как штатный плагин через встроенную папку `Mods` самой игры, язык `RU / EN` переключается прямо в шапке. Поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/probably-stolen/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/probably-stolen-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/24e80506-871d-4223-887a-0b25a9d9389a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 В [GitHub Releases](https://github.com/neoru-droid/probably-stolen-mod-ru/releases/latest) лежат файлы:
 - `ProbablyStolen-PawnTerminal-Mod-v1.0.zip` - мод-меню «Терминал Скупщика» (Windows и Steam Deck / Linux).
