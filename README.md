@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # Probably Stolen - Pawn Terminal Mod Menu v1.0 [EN / RU]
 
@@ -85,7 +85,7 @@ Author: **neoru-droid**
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Probably Stolen - Мод-меню «Терминал Скупщика» v1.0 [EN / RU]
 
